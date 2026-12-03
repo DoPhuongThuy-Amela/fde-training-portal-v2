@@ -370,24 +370,24 @@ const ROLE_LABEL = {
 
 const NAV = {
   employee: [
-    { id: 'S1', label: 'Dashboard',       icon: 'grid',     sid: 'S1' },
-    { id: 'S2', label: 'Hoạt động đào tạo', icon: 'list',   sid: 'S2' },
-    { id: 'S4', label: 'Đăng ký của tôi', icon: 'bookmark', sid: 'S4' },
+    { id: 'S1',  label: 'Dashboard',         icon: 'grid',     sid: 'S1' },
+    { id: 'S2',  label: 'Hoạt động đào tạo', icon: 'list',     sid: 'S2' },
+    { id: 'S4',  label: 'Đăng ký của tôi',   icon: 'bookmark', sid: 'S4' },
   ],
   // GĐ2: vai trò thứ 3 — quản lý trực tiếp
   manager: [
-    { id: 'S1', label: 'Dashboard',       icon: 'grid',        sid: 'S1' },
-    { id: 'S8', label: 'Duyệt đăng ký',   icon: 'checkCircle', sid: 'S8' },
-    { id: 'S2', label: 'Hoạt động đào tạo', icon: 'list',      sid: 'S2' },
-    { id: 'S4', label: 'Đăng ký của tôi', icon: 'bookmark',    sid: 'S4' },
+    { id: 'S1',  label: 'Dashboard',         icon: 'grid',        sid: 'S1' },
+    { id: 'S8',  label: 'Duyệt đăng ký',     icon: 'checkCircle', sid: 'S8' },
+    { id: 'S2',  label: 'Hoạt động đào tạo', icon: 'list',        sid: 'S2' },
+    { id: 'S4',  label: 'Đăng ký của tôi',   icon: 'bookmark',    sid: 'S4' },
   ],
   alc: [
-    { id: 'S1',  label: 'Dashboard',        icon: 'grid',        sid: 'S1' },
-    { id: 'S2',  label: 'Quản lý hoạt động', icon: 'list',       sid: 'S2' },
-    { id: 'S8',  label: 'Duyệt đăng ký',    icon: 'checkCircle', sid: 'S8' },
-    { id: 'S10', label: 'Nhân sự & quản lý', icon: 'users',      sid: 'S10' },
-    { id: 'S6',  label: 'Nguyện vọng',      icon: 'bookmark',    sid: 'S6' },
-    { id: 'S5',  label: 'Tạo hoạt động',    icon: 'plus',        sid: 'S5' },
+    { id: 'S1',  label: 'Dashboard',         icon: 'grid',        sid: 'S1' },
+    { id: 'S2',  label: 'Quản lý hoạt động', icon: 'list',        sid: 'S2' },
+    { id: 'S8',  label: 'Duyệt đăng ký',     icon: 'checkCircle', sid: 'S8' },
+    { id: 'S10', label: 'Nhân sự & quản lý', icon: 'users',       sid: 'S10' },
+    { id: 'S6',  label: 'Nguyện vọng',       icon: 'bookmark',    sid: 'S6' },
+    { id: 'S5',  label: 'Tạo hoạt động',     icon: 'plus',        sid: 'S5' },
   ],
 };
 

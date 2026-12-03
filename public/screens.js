@@ -1708,7 +1708,6 @@ async function approveReg(id) {
   } catch (e) { toast(e.message, 'err'); }
 }
 
-/** Mở hộp thoại từ chối — lý do KHÔNG bắt buộc (ALC yêu cầu) */
 function openReject(id, name, title) {
   modal('Từ chối đăng ký',
     `<div class="card card-tight card-flat mb-4">
@@ -1721,18 +1720,22 @@ function openReject(id, name, title) {
     <div id="rj-msg"></div>
 
     <div class="field">
-      <label for="rj-reason">Lý do từ chối</label>
+      <label for="rj-reason">Lý do từ chối <span class="req">*</span></label>
       <textarea id="rj-reason" maxlength="500"
         placeholder="VD: Trùng lịch dự án tháng này, em đăng ký đợt sau nhé."></textarea>
-      <span class="field-hint">Không bắt buộc, nhưng nên ghi để nhân viên hiểu vì sao.</span>
     </div>`,
     `<button class="btn" onclick="closeModal()">Hủy</button>
      <button class="btn btn-danger" onclick="sendReject(${id})">${icon('x')}Từ chối đăng ký</button>`);
 }
 
 async function sendReject(id) {
+  const reason = $('#rj-reason')?.value.trim();
+  if (!reason) {
+    $('#rj-msg').innerHTML = `<div class="alert alert-err">${icon('alert')}<span>Vui lòng nhập lý do từ chối</span></div>`;
+    return;
+  }
   try {
-    await API.post(`/api/registrations/${id}/reject`, { reason: $('#rj-reason').value });
+    await API.post(`/api/registrations/${id}/reject`, { reason });
     closeModal();
     toast('Đã từ chối — nhân viên nhận được thông báo');
     await loadNotifCount();

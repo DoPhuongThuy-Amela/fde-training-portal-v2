@@ -1087,8 +1087,8 @@ route('POST', /^\/api\/registrations\/(\d+)\/reject$/, async (req, res, m) => {
   const r = loadReviewable(req, res, u, regId);
   if (!r) return;
 
-  // Quyết định 3 của ALC: lý do KHÔNG bắt buộc
   const reason = String(b.reason || '').trim().slice(0, 500);
+  if (!reason) return json(res, 400, { error: 'Vui lòng nhập lý do từ chối' });
 
   db.prepare(
     `UPDATE registrations SET status = 'rejected', reject_reason = ?,
