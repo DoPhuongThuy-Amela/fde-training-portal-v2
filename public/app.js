@@ -434,7 +434,6 @@ const SCREEN_TITLE = {
   S6: 'Nguyện vọng đào tạo',
   S7: 'Chi tiết & người đăng ký',
   S8: 'Duyệt đăng ký',
-  S9: 'Cài đặt tài khoản',
   S10: 'Nhân sự & quản lý',
 };
 
@@ -469,9 +468,6 @@ function layout(inner) {
             ${icon(n.icon)}<span>${n.label}</span><span class="sid">${n.sid}</span>
           </button>`).join('')}
         <div class="nav-label">Tài khoản</div>
-        <button class="nav-item ${S.screen === 'S9' ? 'on' : ''}" onclick="go('S9')" title="Cài đặt">
-          ${icon('settings')}<span>Cài đặt</span><span class="sid">S9</span>
-        </button>
         <button class="nav-item" onclick="doLogout()" title="Đăng xuất">
           ${icon('logout')}<span>Đăng xuất</span>
         </button>
@@ -505,7 +501,6 @@ function layout(inner) {
           </button>
           <div class="notif-panel hidden" id="notif-panel"></div>
         </div>
-        <button class="iconbtn" onclick="go('S9')" aria-label="Cài đặt tài khoản">${icon('settings')}</button>
         <button class="iconbtn" onclick="doLogout()" aria-label="Đăng xuất">${icon('logout')}</button>
       </header>
       <main class="content" id="screen">${inner}</main>
